@@ -44,11 +44,25 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
   const form = document.getElementById('signup-form');
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault();
     const feedback = form.querySelector('.form-feedback');
     if (!form.reportValidity()) return;
-    feedback.textContent = 'Vielen Dank! Das Formular ist als Demo gestaltet. Es wurden keine Daten übertragen oder gespeichert. Für echte Anmeldungen kann später die Datenbank angebunden werden.';
+    const payload = Object.fromEntries(new FormData(form).entries());
+    payload.consent = form.elements.consent.checked;
+    const submit = form.querySelector('button[type="submit"]');
+    const original = submit.innerHTML;
+    submit.disabled = true;
+    submit.innerHTML = '<span>Wird gesendet …</span>';
+    try {
+      const response = await fetch('/api/testkunden', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || 'Die Anmeldung konnte nicht verarbeitet werden.');
+      feedback.textContent = 'Vielen Dank! Deine Interessenbekundung wurde erfolgreich übermittelt.';
+      form.reset();
+    } catch (error) {
+      feedback.textContent = error.message === 'Failed to fetch' ? 'Der Anmeldeservice ist noch nicht verbunden. Bitte versuche es später erneut.' : error.message;
+    } finally { submit.disabled = false; submit.innerHTML = original; }
     form.reset();
   });
 })();
