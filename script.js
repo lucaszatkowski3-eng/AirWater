@@ -37,6 +37,13 @@
     menuButton.setAttribute('aria-expanded', 'false');
   }));
 
+  document.querySelectorAll('.part-button').forEach(button => {
+    button.addEventListener('click', () => {
+      document.querySelectorAll('.part-button').forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+    });
+  });
+
   document.querySelectorAll('.faq-item').forEach(item => {
     item.addEventListener('toggle', () => {
       if (item.open) document.querySelectorAll('.faq-item').forEach(other => {
