@@ -63,6 +63,5 @@
     } catch (error) {
       feedback.textContent = error.message === 'Failed to fetch' ? 'Der Anmeldeservice ist noch nicht verbunden. Bitte versuche es später erneut.' : error.message;
     } finally { submit.disabled = false; submit.innerHTML = original; }
-    form.reset();
   });
 })();
