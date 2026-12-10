@@ -3,3 +3,37 @@
 
 .privacy-draft{border-top:1px solid #1c303b;padding-top:18px;color:#718994;font-size:9px;line-height:1.8;max-width:1000px}
 .privacy-draft strong{color:#a7c3d0}
+
+
+/* WatAir impact story, photography and editorial details */
+.site-header{position:fixed;transition:background .3s,border-color .3s}
+.site-header.scrolled{background:rgba(4,16,25,.92);border-color:rgba(255,255,255,.08)}
+.hero{background-image:linear-gradient(90deg,rgba(4,15,24,.98) 0%,rgba(4,15,24,.86) 48%,rgba(4,15,24,.62) 100%),url('https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=2200&q=85');background-size:cover;background-position:center}
+.hero-grid{opacity:.08}
+.impact-section{background:#f1f6f7;color:#091c28}
+.impact-photo{height:min(68vw,620px);min-height:360px;position:relative;overflow:hidden;background:#0a2637}
+.impact-photo img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72) contrast(1.05);transform:scale(1.02)}
+.impact-photo-overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,18,28,.72),transparent 55%),linear-gradient(90deg,rgba(3,18,28,.22),transparent)}
+.impact-photo-caption{position:absolute;bottom:32px;left:10vw;color:#e7f6fa;font-size:9px;letter-spacing:.18em}
+.impact-content{padding-top:120px;padding-bottom:130px}
+.impact-heading{display:grid;grid-template-columns:1fr 1fr;gap:10%;margin:65px 0 70px}
+.impact-overline{font-size:9px;letter-spacing:.18em;color:#258eae;font-weight:700}
+.impact-heading h2{font:600 clamp(48px,5.6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-.06em;margin:22px 0 0}
+.impact-heading h2 em,.impact-commitment h3 em{font-style:normal;color:#239bc9}
+.impact-intro{max-width:520px;align-self:end}
+.impact-lead{font:500 23px/1.45 Manrope,sans-serif;letter-spacing:-.03em;color:#183544;margin:0 0 20px}
+.impact-intro p:not(.impact-lead){font-size:13px;line-height:1.9;color:#687b84}
+.impact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.impact-card{background:#fff;border:1px solid #e0e9eb;overflow:hidden}
+.impact-card>img{width:100%;height:230px;display:block;object-fit:cover;filter:saturate(.78);transition:transform .7s}
+.impact-card:hover>img{transform:scale(1.045)}
+.impact-card-body{padding:25px}
+.impact-card-body>span{font-size:8px;letter-spacing:.16em;color:#299dc4;font-weight:700}
+.impact-card h3{font:600 19px Manrope;margin:17px 0 12px;color:#102b3b}
+.impact-card p{font-size:11px;line-height:1.85;color:#71838b;margin:0}
+.impact-commitment{margin-top:55px;padding:38px;background:#0b2636;color:#edf8fb;display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}
+.impact-commitment h3{font:600 clamp(24px,3vw,36px)/1.2 Manrope;margin:15px 0 0;letter-spacing:-.04em}
+.impact-commitment p{font-size:11px;line-height:1.9;color:#a6bbc5;margin:0}
+@media(max-width:900px){.impact-heading{display:block}.impact-intro{margin-top:35px}.impact-cards{grid-template-columns:repeat(2,1fr)}.impact-commitment{grid-template-columns:1fr;gap:25px}}
+@media(max-width:650px){.site-header{position:absolute}.hero{background-position:58% center}.impact-photo{height:440px;min-height:0}.impact-content{padding-top:82px;padding-bottom:85px}.impact-heading{margin:45px 0}.impact-heading h2{font-size:49px}.impact-cards{grid-template-columns:1fr;gap:16px}.impact-card>img{height:210px}.impact-commitment{padding:25px}.impact-photo-caption{left:7vw;right:7vw;font-size:8px;line-height:1.7}}
+@media(prefers-reduced-motion:reduce){.impact-card>img{transition:none}}
