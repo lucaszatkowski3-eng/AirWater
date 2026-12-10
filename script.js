@@ -1,77 +1,164 @@
-(() => {
-  const progress = document.querySelector('.scroll-progress');
-  const header = document.querySelector('.site-header');
-  const updateProgress = () => {
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    progress.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
-    header.classList.toggle('scrolled', window.scrollY > 24);
-  };
-  window.addEventListener('scroll', updateProgress, { passive: true });
-  updateProgress();
+// WATAIR - JAVASCRIPT
 
-  const revealItems = document.querySelectorAll('.reveal');
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) revealItems.forEach(item => item.classList.add('is-visible'));
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
+// 1. NAVIGATION
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
+
+menuButton.addEventListener("click", function() {
+    navLinks.classList.toggle("open");
+});
+
+const navigationLinks = document.querySelectorAll(".nav-links a");
+
+navigationLinks.forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("open");
+    });
+});
+
+
+// 2. HEADER BEIM SCROLLEN
+const header = document.getElementById("header");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 50) {
+        header.classList.add("scrolled");
+    } else {
+        header.classList.remove("scrolled");
+    }
+});
+
+
+// 3. SCROLL-ANIMATIONEN
+const animatedElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          obs.unobserve(entry.target);
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
         }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
-    revealItems.forEach(item => observer.observe(item));
-  } else {
-    revealItems.forEach(item => item.classList.add('is-visible'));
-  }
-
-  const menuButton = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('.main-nav');
-  menuButton.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
-  });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-  }));
-
-  document.querySelectorAll('.part-button').forEach(button => {
-    button.addEventListener('click', () => {
-      document.querySelectorAll('.part-button').forEach(item => item.classList.remove('active'));
-      button.classList.add('active');
     });
-  });
+}, {
+    threshold: 0.15
+});
 
-  document.querySelectorAll('.faq-item').forEach(item => {
-    item.addEventListener('toggle', () => {
-      if (item.open) document.querySelectorAll('.faq-item').forEach(other => {
-        if (other !== item) other.open = false;
-      });
+animatedElements.forEach(function(element) {
+    observer.observe(element);
+});
+
+
+// 4. GERÄTEKOMPONENTEN
+const componentButtons = document.querySelectorAll(".component");
+const componentDetail = document.getElementById("componentDetail");
+
+const componentInformation = [
+    {
+        title: "Lufteinlass und Vorfilter",
+        text: "Über den Lufteinlass gelangt Umgebungsluft in das Gerät. Ein Vorfilter soll größere Staub- und Schmutzpartikel zurückhalten, bevor die Luft weitergeleitet wird."
+    },
+    {
+        title: "Lüfter",
+        text: "Der Lüfter sorgt dafür, dass die Umgebungsluft durch das Gerät strömt. Die Luftbewegung ist wichtig, damit kontinuierlich neue feuchte Luft zum Kühlbereich gelangt."
+    },
+    {
+        title: "Kühlmodul",
+        text: "Das Kühlmodul kühlt die Luft ab. Wenn die Luft ausreichend abgekühlt wird, kann ein Teil der enthaltenen Feuchtigkeit zu flüssigem Wasser kondensieren."
+    },
+    {
+        title: "Kondensatwanne",
+        text: "Die Kondensatwanne fängt das Wasser auf, das sich am gekühlten Bereich bildet. Von dort kann es kontrolliert in den Wassertank geleitet werden."
+    },
+    {
+        title: "Wassertank",
+        text: "Der Tank dient als Zwischenspeicher für das gewonnene Wasser. Er soll außerdem so gestaltet sein, dass das Wasser möglichst geschützt aufbewahrt wird."
+    },
+    {
+        title: "Display und Steuerung",
+        text: "Die Steuerung überwacht Sensoren und steuert die Bauteile. Das Display kann später beispielsweise Temperatur, Luftfeuchtigkeit, Betriebszustand und Wassermenge anzeigen."
+    },
+    {
+        title: "Filterstufen",
+        text: "Die geplanten Filterstufen sollen die Wasserqualität verbessern. Welche Filter notwendig sind, muss durch Untersuchungen und Wasseranalysen bestimmt werden."
+    },
+    {
+        title: "Pumpe und Wasserweg",
+        text: "Die Pumpe transportiert das Wasser durch die vorgesehenen Leitungen. Der Wasserweg verbindet die Auffangwanne, den Tank und die Aufbereitungsstufen."
+    }
+];
+
+componentButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        componentButtons.forEach(function(otherButton) {
+            otherButton.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const componentNumber = Number(button.dataset.component);
+        const information = componentInformation[componentNumber];
+
+        const label = document.createElement("span");
+        label.className = "eyebrow";
+        label.textContent = "BAUTEIL " + String(componentNumber + 1).padStart(2, "0");
+
+        const heading = document.createElement("h3");
+        heading.textContent = information.title;
+
+        const paragraph = document.createElement("p");
+        paragraph.textContent = information.text;
+
+        componentDetail.replaceChildren(label, heading, paragraph);
     });
-  });
+});
 
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const form = document.getElementById('signup-form');
-  form.addEventListener('submit', async event => {
+
+// 5. DEMO-FORMULAR
+const interestForm = document.getElementById("interestForm");
+const formCard = document.getElementById("formCard");
+const successCard = document.getElementById("successCard");
+const successMessage = document.getElementById("successMessage");
+const backButton = document.getElementById("backButton");
+
+interestForm.addEventListener("submit", function(event) {
     event.preventDefault();
-    const feedback = form.querySelector('.form-feedback');
-    if (!form.reportValidity()) return;
-    const payload = Object.fromEntries(new FormData(form).entries());
-    payload.consent = form.elements.consent.checked;
-    const submit = form.querySelector('button[type="submit"]');
-    const original = submit.innerHTML;
-    submit.disabled = true;
-    submit.innerHTML = '<span>Wird gesendet …</span>';
-    try {
-      const response = await fetch('/api/testkunden', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(result.error || 'Die Anmeldung konnte nicht verarbeitet werden.');
-      feedback.textContent = 'Vielen Dank! Deine Interessenbekundung wurde erfolgreich übermittelt.';
-      form.reset();
-    } catch (error) {
-      feedback.textContent = error.message === 'Failed to fetch' ? 'Der Anmeldeservice ist noch nicht verbunden. Bitte versuche es später erneut.' : error.message;
-    } finally { submit.disabled = false; submit.innerHTML = original; }
-  });
-})();
+
+    if (!interestForm.checkValidity()) {
+        interestForm.reportValidity();
+        return;
+    }
+
+    const firstName = document.getElementById("firstName").value;
+    const interest = document.getElementById("interest").value;
+
+    successMessage.textContent =
+        "Hallo " + firstName +
+        "! Deine Demo-Anfrage zum Thema " +
+        interest +
+        " wurde erfolgreich simuliert.";
+
+    formCard.style.display = "none";
+    successCard.classList.add("visible");
+
+    successCard.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    // Die Formulardaten werden nicht gespeichert.
+    // Es wird nichts an einen Server gesendet.
+    // Es findet keine echte Bestellung statt.
+});
+
+
+// 6. ZURÜCK ZUM FORMULAR
+backButton.addEventListener("click", function() {
+    successCard.classList.remove("visible");
+    formCard.style.display = "block";
+    interestForm.reset();
+
+    formCard.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+});

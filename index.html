@@ -1,158 +1,398 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07131e">
-  <meta name="description" content="WatAir erforscht Wassergewinnung aus Luftfeuchtigkeit – mit einer langfristigen Perspektive für Haushalte und wasserarme Gemeinden.">
-  <title>WatAir – Wasser neu denken. Zukunft gemeinsam entwickeln.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WatAir – Wir entwickeln eine Möglichkeit, Wasser aus Luft zu gewinnen.">
+    <title>WatAir – Wasser aus Luft</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#start" aria-label="WATAIR Startseite"><img src="assets/watair-logo.svg" alt="WATAIR"></a>
-    <nav class="main-nav" aria-label="Hauptnavigation"><a href="#vision">Vision</a><a href="#produkt">Produkt</a><a href="#geraeteaufbau">Geräteaufbau</a><a href="#technologie">Technologie</a><a href="#impact">WatAir hilft</a><a href="#prinzip">Prinzip</a><a href="#faq">FAQ</a></nav>
-    <a class="nav-cta" href="#testkunden">Testkunde werden <span>↗</span></a>
-    <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false"><i></i><i></i></button>
-  </header>
+    <header class="header" id="header">
+        <nav class="navigation container">
+            <a href="#start" class="brand">
+                <img src="assets/watair-logo.png" alt="WatAir Logo">
+                <span>WatAir</span>
+            </a>
 
-  <main>
-    <section class="hero" id="start">
-      <div class="hero-glow"></div><div class="hero-grid"></div>
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> WATAIR · ENTWICKLUNG & GEMEINSINN <span class="eyebrow-line"></span> WASSER NEU DENKEN</div>
-        <h1>Wasser ist überall.<br><span>Auch in der Luft.</span></h1>
-        <p class="hero-lead">WatAir erforscht, wie sich Feuchtigkeit aus der Umgebungsluft nutzen lässt – für neue Möglichkeiten im Alltag und langfristig auch für Regionen, in denen Wasser knapp ist.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#testkunden">Als Testkunde vormerken <span>↗</span></a><a class="text-link" href="#vision">Projekt entdecken <span>↓</span></a></div>
-        <div class="hero-note"><span class="note-icon">✳</span><span>Ein Projekt in Entwicklung.<br><b>Sei von Anfang an dabei.</b></span></div>
-      </div>
-      <div class="hero-product"><div class="product-orbit orbit-one"></div><div class="product-orbit orbit-two"></div><div class="product-stage"><img src="assets/watair-tower.svg" alt="Konzeptvisualisierung des WatAir Tower Home"></div><div class="floating-tag tag-top"><span class="tag-dot"></span> TOWER HOME <small>CONCEPT DESIGN</small></div><div class="floating-tag tag-bottom"><span class="water-drop">◈</span><span>Technik mit Perspektive<small>Entwickelt mit Verantwortung</small></span></div></div>
-      <div class="hero-bottom"><span>01 / DIE ZUKUNFT BEGINNT MIT EINER IDEE</span><a href="#vision">SCROLLEN <span>↓</span></a><span>DESIGNED AROUND TOMORROW</span></div>
-    </section>
+            <button class="menu-button" id="menuButton" aria-label="Menü öffnen">☰</button>
 
-    <section class="intro section-pad" id="vision">
-      <div class="section-kicker reveal"><span>01</span> DIE IDEE DAHINTER</div>
-      <div class="intro-layout"><h2 class="reveal">Ein neuer Blick<br>auf <em>Wasser.</em></h2><div class="intro-text reveal"><p class="large-copy">Was wäre, wenn Wassergewinnung dort ergänzt werden könnte, wo klassische Versorgung an Grenzen stößt?</p><p>WatAir ist ein eigenständig entwickeltes Technikprojekt. Wir untersuchen, wie ein System Luftfeuchtigkeit kondensieren, Wasser sammeln und anschließend sicher aufbereiten könnte. Dabei geht es nicht nur um ein Gerät für Zuhause, sondern um die Frage, wie dezentrale Lösungen künftig einen Beitrag leisten können.</p><span class="micro-label">UNSERE HALTUNG · FORSCHEN, TESTEN, VERBESSERN</span></div></div>
-      <div class="statement reveal"><span class="statement-mark">“</span><p>Die Zukunft der Wasserversorgung beginnt mit <span>neuen Möglichkeiten.</span></p><span class="statement-caption">WATAIR · VON DER IDEE ZUM PRÜFBAREN PROTOTYP</span></div>
-    </section>
+            <div class="nav-links" id="navLinks">
+                <a href="#idee">Unsere Idee</a>
+                <a href="#technik">Technologie</a>
+                <a href="#aufbau">Geräteaufbau</a>
+                <a href="#vision">Unsere Vision</a>
+                <a href="#kontakt" class="nav-button">Mitmachen</a>
+            </div>
+        </nav>
+    </header>
 
-    <section class="product-section section-pad" id="produkt">
-      <div class="section-kicker reveal"><span>02</span> DAS PRODUKT</div>
-      <div class="product-heading"><div><h2 class="reveal">Lernen Sie den<br><em>Tower Home</em> kennen.</h2><p class="reveal">Ein eigenständiges Designkonzept für einen neuen Umgang mit Wasser im eigenen Zuhause.</p></div><div class="product-index reveal">WT / 001<br><span>HOME CONCEPT</span></div></div>
-      <div class="showcase reveal"><div class="showcase-aura"></div><img src="assets/watair-tower.svg" alt="WatAir Tower Home – Produktkonzept"><div class="showcase-caption"><span>01 — TOWER HOME</span><span>DESIGN STUDY / 2026</span></div><div class="showcase-label"><span class="label-line"></span> FORM FOLLOWS FUNCTION</div></div>
-<section class="cutaway-section section-pad" id="geraeteaufbau">
-<div class="section-kicker reveal"><span>02A</span> DAS GERÄT IM DETAIL</div>
-<div class="cutaway-heading"><div><h2 class="reveal">Was steckt<br><em>im WatAir?</em></h2></div><p class="reveal">Die Grafik zeigt den geplanten inneren Aufbau als verständlichen Schnitt durch das Gerät. Wählen Sie eine Komponente aus, um ihre Aufgabe zu sehen.</p></div>
-<div class="cutaway-layout"><div class="cutaway-visual reveal"><img src="assets/watair-technical-cutaway.svg" alt="Beschriftete technische Schnittgrafik des WatAir Tower Home mit zehn Bauteilen"></div>
-<div class="cutaway-parts">
-<button class="part-button active" type="button" data-part="1"><span>01</span><b>Lufteinlass & Vorfilter</b><small>Nimmt Umgebungsluft auf und hält grobe Partikel zurück.</small></button>
-<button class="part-button" type="button" data-part="2"><span>02</span><b>Lüfter</b><small>Bewegt die Luft kontrolliert durch das Gerät.</small></button>
-<button class="part-button" type="button" data-part="3"><span>03</span><b>Kühlmodul</b><small>Kühlt eine Oberfläche unter den Taupunkt, damit Feuchtigkeit kondensieren kann.</small></button>
-<button class="part-button" type="button" data-part="4"><span>04</span><b>Kondensatwanne</b><small>Fängt die entstehenden Wassertropfen auf und leitet sie weiter.</small></button>
-<button class="part-button" type="button" data-part="5"><span>05</span><b>Wassertank</b><small>Speichert das gesammelte Rohwasser zwischen.</small></button>
-<button class="part-button" type="button" data-part="6"><span>06</span><b>Display</b><small>Zeigt später Betriebszustand, Füllstand und Wartungshinweise.</small></button>
-<button class="part-button" type="button" data-part="7"><span>07</span><b>Steuerung</b><small>Koordiniert Lüfter, Kühlung, Pumpe und Sensoren.</small></button>
-<button class="part-button" type="button" data-part="8"><span>08</span><b>Aufbereitungsstufen</b><small>Sollen die Wasserqualität verbessern; Auswahl und Wirksamkeit müssen geprüft werden.</small></button>
-<button class="part-button" type="button" data-part="9"><span>09</span><b>Pumpe & Wasserweg</b><small>Transportiert Wasser zwischen Tank, Aufbereitung und Entnahme.</small></button>
-<button class="part-button" type="button" data-part="10"><span>10</span><b>Wasserauslass</b><small>Vorgesehene Stelle zur Entnahme des aufbereiteten Wassers.</small></button>
-</div></div><p class="cutaway-disclaimer">Wichtiger Hinweis: Dies ist eine Funktions- und Konzeptskizze, keine maßstabsgetreue Konstruktionszeichnung. Die genaue Position, Dimensionierung und Auswahl der Bauteile wird beim realen Prototyp festgelegt. Eine Trinkwassereignung ist noch nicht nachgewiesen.</p></section>      <div class="feature-grid">
-        <article class="feature reveal"><span class="feature-no">01 / DESIGN</span><div class="feature-icon">⌑</div><h3>Für den Wohnraum gedacht.</h3><p>Eine klare, reduzierte Formensprache mit warmer Holzoptik und hochwertigen Metallakzenten.</p></article>
-        <article class="feature reveal"><span class="feature-no">02 / INTERAKTION</span><div class="feature-icon">▤</div><h3>Alles im Blick.</h3><p>Das Konzept zeigt ein integriertes Display für eine übersichtliche Bedienung und Statusanzeigen.</p></article>
-        <article class="feature reveal"><span class="feature-no">03 / ALLTAG</span><div class="feature-icon">⌁</div><h3>Wasser auf Knopfdruck.</h3><p>Die geplante Nutzung ist einfach und intuitiv: ein Gerät, ein klarer Ablauf, ein neuer Ansatz.</p></article>
-      </div>
-      <p class="disclaimer reveal">Hinweis: Die Abbildungen zeigen eine Konzeptvisualisierung. Funktionen, technische Leistungswerte, Wasserqualität, Verfügbarkeit und Serienausführung sind noch Gegenstand der Entwicklung und Prüfung. Eine Trinkwassereignung ist zum jetzigen Zeitpunkt nicht zugesichert.</p>
-    </section>
+    <main>
+        <section class="hero" id="start">
+            <div class="hero-background"></div>
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <span class="eyebrow">INNOVATION · WASSER · ZUKUNFT</span>
+                    <h1>Wasser ist überall.<br><span>Auch in der Luft.</span></h1>
+                    <p>
+                        WatAir entwickelt ein Gerät, das Feuchtigkeit aus der
+                        Umgebungsluft gewinnen und daraus Wasser aufbereiten soll.
+                        Eine Idee mit dem Ziel, neue Möglichkeiten für die
+                        Wasserversorgung zu schaffen.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#idee" class="button button-primary">Projekt entdecken</a>
+                        <a href="#technik" class="button button-outline">Technologie ansehen</a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="status-dot"></span>
+                        Ein Entwicklungsprojekt mit Zukunft
+                    </div>
+                </div>
 
-    
-    <section class="impact-section" id="impact">
-      <div class="impact-photo">
-        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85" alt="Wasseroberfläche im natürlichen Licht" loading="lazy">
-        <div class="impact-photo-overlay"></div>
-        <div class="impact-photo-caption">WASSER IST LEBEN · ZUGANG IST NICHT ÜBERALL SELBSTVERSTÄNDLICH</div>
-      </div>
-      <div class="impact-content section-pad">
-        <div class="section-kicker reveal"><span>04</span> WATAIR FÜR GEMEINSCHAFTEN</div>
-        <div class="impact-heading">
-          <div><span class="impact-overline reveal">TECHNOLOGIE MIT EINEM GRÖSSEREN ZIEL</span><h2 class="reveal">Nicht nur für<br><em>ein Zuhause.</em></h2></div>
-          <div class="impact-intro reveal"><p class="impact-lead">Wir möchten WatAir langfristig auch dort denken, wo Wasser knapp und Versorgung schwierig ist.</p><p>In ländlichen Regionen und abgelegenen Dörfern kann der Zugang zu sauberem Wasser eine tägliche Herausforderung sein. WatAir untersucht deshalb perspektivisch, ob kompakte Systeme als ergänzende, lokal betreibbare Wasserquelle helfen könnten – angepasst an Klima, Energieversorgung, Wartungsmöglichkeiten und die Bedürfnisse der Menschen vor Ort.</p></div>
+                <div class="hero-image reveal">
+                    <img src="assets/watair-geraet.png" alt="Das WatAir-Gerät">
+                    <div class="image-label">
+                        <span>WATAIR</span>
+                        <small>ATMOSPHERIC WATER GENERATOR</small>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bottom">
+                <span>SCROLLE, UM MEHR ZU ERFAHREN</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section class="section" id="idee">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">DIE GRUNDIDEE</span>
+                    <h2>Eine neue Quelle für Wasser?</h2>
+                    <p>
+                        In der Luft befindet sich Feuchtigkeit. WatAir untersucht,
+                        wie man diese Feuchtigkeit technisch nutzen und Wasser
+                        daraus gewinnen kann.
+                    </p>
+                </div>
+
+                <div class="idea-grid">
+                    <article class="idea-card reveal">
+                        <div class="card-icon">01</div>
+                        <h3>Ein Problem erkennen</h3>
+                        <p>
+                            Sauberes Wasser ist nicht überall selbstverständlich.
+                            In manchen Regionen ist der Zugang zu Wasser schwierig.
+                        </p>
+                    </article>
+                    <article class="idea-card reveal">
+                        <div class="card-icon">02</div>
+                        <h3>Eine Idee entwickeln</h3>
+                        <p>
+                            WatAir möchte die Feuchtigkeit der Umgebungsluft
+                            aufnehmen und durch Abkühlung kondensieren lassen.
+                        </p>
+                    </article>
+                    <article class="idea-card reveal">
+                        <div class="card-icon">03</div>
+                        <h3>Eine Lösung bauen</h3>
+                        <p>
+                            Ein technischer Prototyp soll zeigen, wie die einzelnen
+                            Bauteile zusammenarbeiten und wie viel Wasser gewonnen
+                            werden kann.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark-section" id="technik">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">DIE TECHNOLOGIE</span>
+                    <h2>Wie funktioniert WatAir?</h2>
+                    <p>
+                        Das Grundprinzip nennt sich atmosphärische Wassergewinnung.
+                        Dabei wird Wasserdampf aus der Luft zu flüssigem Wasser.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-card reveal">
+                        <div class="process-number">01</div>
+                        <div class="process-symbol">🌬</div>
+                        <h3>Luft aufnehmen</h3>
+                        <p>
+                            Ein Lüfter zieht Umgebungsluft in das Gerät.
+                            Ein Vorfilter hält grobe Staubpartikel zurück.
+                        </p>
+                    </article>
+                    <article class="process-card reveal">
+                        <div class="process-number">02</div>
+                        <div class="process-symbol">❄</div>
+                        <h3>Luft abkühlen</h3>
+                        <p>
+                            Ein Kühlmodul kühlt die Luft ab. Unter geeigneten
+                            Bedingungen entsteht dabei Kondenswasser.
+                        </p>
+                    </article>
+                    <article class="process-card reveal">
+                        <div class="process-number">03</div>
+                        <div class="process-symbol">💧</div>
+                        <h3>Wasser sammeln</h3>
+                        <p>
+                            Das entstandene Wasser wird in einer Auffangwanne
+                            gesammelt und in einen Tank geleitet.
+                        </p>
+                    </article>
+                    <article class="process-card reveal">
+                        <div class="process-number">04</div>
+                        <div class="process-symbol">✓</div>
+                        <h3>Wasser aufbereiten</h3>
+                        <p>
+                            Geplante Filter- und Kontrollstufen sollen die
+                            Wasserqualität verbessern und überprüfen.
+                        </p>
+                    </article>
+                </div>
+
+                <p class="technical-note">
+                    Hinweis: Trinkwasserqualität ist bisher nicht nachgewiesen.
+                    Dafür sind geeignete Aufbereitung, Messungen und unabhängige
+                    Prüfungen erforderlich.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="aufbau">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">DAS GERÄT</span>
+                    <h2>Ein Blick ins Innere</h2>
+                    <p>
+                        Die wichtigsten Bestandteile des geplanten WatAir-Systems
+                        und ihre jeweiligen Aufgaben.
+                    </p>
+                </div>
+
+                <div class="device-layout">
+                    <div class="device-picture reveal">
+                        <img src="assets/watair-geraet.png" alt="Ansicht des WatAir-Prototyps">
+                        <span class="picture-caption">WatAir – Konzeptdarstellung</span>
+                    </div>
+
+                    <div class="component-list reveal">
+                        <button class="component active" data-component="0">
+                            <span class="component-number">01</span>
+                            <span><strong>Lufteinlass und Vorfilter</strong><small>Nimmt Umgebungsluft auf und hält grobe Partikel zurück.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="1">
+                            <span class="component-number">02</span>
+                            <span><strong>Lüfter</strong><small>Bewegt die Luft durch das Gerät.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="2">
+                            <span class="component-number">03</span>
+                            <span><strong>Kühlmodul</strong><small>Kühlt die Luft ab, damit Feuchtigkeit kondensieren kann.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="3">
+                            <span class="component-number">04</span>
+                            <span><strong>Kondensatwanne</strong><small>Fängt das entstehende Wasser auf.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="4">
+                            <span class="component-number">05</span>
+                            <span><strong>Wassertank</strong><small>Speichert das gesammelte Wasser.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="5">
+                            <span class="component-number">06</span>
+                            <span><strong>Display und Steuerung</strong><small>Zeigt Messwerte und steuert den Betrieb.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="6">
+                            <span class="component-number">07</span>
+                            <span><strong>Filterstufen</strong><small>Sollen die Wasserqualität verbessern.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                        <button class="component" data-component="7">
+                            <span class="component-number">08</span>
+                            <span><strong>Pumpe und Wasserweg</strong><small>Transportieren Wasser zwischen den Bauteilen.</small></span>
+                            <span class="component-arrow">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="component-detail" id="componentDetail">
+                    <span class="eyebrow">BAUTEIL 01</span>
+                    <h3>Lufteinlass und Vorfilter</h3>
+                    <p>
+                        Über den Lufteinlass gelangt Umgebungsluft in das Gerät.
+                        Ein Vorfilter soll größere Staub- und Schmutzpartikel
+                        zurückhalten, bevor die Luft weitergeleitet wird.
+                    </p>
+                </div>
+
+                <p class="technical-note">
+                    Die Darstellung ist eine Konzeptansicht. Die endgültige
+                    Anordnung und Dimensionierung der Bauteile wird beim Bau
+                    und Testen des Prototyps festgelegt.
+                </p>
+            </div>
+        </section>
+
+        <section class="vision-section" id="vision">
+            <div class="container vision-content reveal">
+                <span class="eyebrow">UNSERE VISION</span>
+                <h2>Wasser sollte keine Selbstverständlichkeit sein müssen.</h2>
+                <p>
+                    Langfristig möchte WatAir untersuchen, ob kompakte Geräte
+                    einen Beitrag zur Wasserversorgung in Regionen mit
+                    Wasserknappheit leisten können – zum Beispiel in kleineren
+                    Gemeinden und abgelegenen Dörfern.
+                </p>
+                <a href="#kontakt" class="button button-light">Projekt unterstützen</a>
+            </div>
+        </section>
+
+        <section class="section" id="ziele">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">UNSERE PLANUNG</span>
+                    <h2>Was WatAir erreichen möchte</h2>
+                    <p>
+                        Diese Werte sind derzeit Planungsziele und noch keine
+                        nachgewiesenen Leistungsdaten.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card reveal">
+                        <strong>2 L</strong>
+                        <span>Wasser pro Person und Tag als Planungswert</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <strong>90 %</strong>
+                        <span>Angestrebte technische Verfügbarkeit</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <strong>1 Tag</strong>
+                        <span>Geplanter Tankpuffer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark-section" id="kontakt">
+            <div class="container contact-layout">
+                <div class="contact-text reveal">
+                    <span class="eyebrow">WIR SUCHEN INTERESSIERTE</span>
+                    <h2>Werde Teil der WatAir-Idee.</h2>
+                    <p>
+                        Du möchtest mehr über das Projekt erfahren oder
+                        Interesse an einem zukünftigen Testgerät anmelden?
+                        Dann kannst du hier eine unverbindliche Demo-Anfrage
+                        ausfüllen.
+                    </p>
+                    <div class="contact-benefit"><span>✓</span> Unverbindliche Anfrage</div>
+                    <div class="contact-benefit"><span>✓</span> Keine echte Bestellung</div>
+                    <div class="contact-benefit"><span>✓</span> Keine Zahlungsdaten erforderlich</div>
+                </div>
+
+                <div class="form-card reveal" id="formCard">
+                    <div class="form-heading">
+                        <span class="eyebrow">WATAIR DEMO</span>
+                        <h3>Interesse anmelden</h3>
+                        <p>Alle Angaben sind nur für diese lokale Demonstration.</p>
+                    </div>
+
+                    <form id="interestForm">
+                        <label for="firstName">Vorname</label>
+                        <input type="text" id="firstName" placeholder="Dein Vorname" required>
+
+                        <label for="lastName">Nachname</label>
+                        <input type="text" id="lastName" placeholder="Dein Nachname" required>
+
+                        <label for="email">E-Mail-Adresse</label>
+                        <input type="email" id="email" placeholder="name@beispiel.de" required>
+
+                        <label for="interest">Wofür interessierst du dich?</label>
+                        <select id="interest" required>
+                            <option value="">Bitte auswählen</option>
+                            <option value="Informationen">Weitere Informationen</option>
+                            <option value="Testgerät">Zukünftiges Testgerät</option>
+                            <option value="Zusammenarbeit">Zusammenarbeit</option>
+                            <option value="Unterstützung">Projekt unterstützen</option>
+                        </select>
+
+                        <div class="demo-payment">
+                            <div class="demo-payment-icon">◇</div>
+                            <div>
+                                <strong>Demo-Bestellung</strong>
+                                <p>
+                                    Die nächste Ansicht simuliert einen
+                                    Bestellabschluss. Es wird kein Geld
+                                    eingezogen und es werden keine Bankdaten
+                                    abgefragt.
+                                </p>
+                            </div>
+                        </div>
+
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="consent" required>
+                            <span>
+                                Ich habe verstanden, dass dies nur eine
+                                unverbindliche Demonstration ist.
+                            </span>
+                        </label>
+
+                        <button type="submit" class="button button-primary form-submit">
+                            Anfrage absenden <span>→</span>
+                        </button>
+
+                        <p class="form-small">
+                            Demo-Modus: Die Eingaben werden nicht gespeichert
+                            und nicht an einen Server gesendet.
+                        </p>
+                    </form>
+                </div>
+
+                <div class="success-card" id="successCard">
+                    <div class="success-icon">✓</div>
+                    <span class="eyebrow">DEMO ERFOLGREICH</span>
+                    <h2>Vielen Dank!</h2>
+                    <p id="successMessage">Deine Demo-Anfrage wurde verarbeitet.</p>
+                    <p class="success-note">
+                        Dies ist nur eine lokale Simulation. Es wurde keine
+                        echte Bestellung aufgegeben und keine Zahlung ausgelöst.
+                    </p>
+                    <button class="button button-primary" id="backButton">Zurück zur Website</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="assets/watair-logo.png" alt="WatAir Logo">
+                <span>WatAir</span>
+            </div>
+            <p>Eine Idee für eine neue Möglichkeit der Wassergewinnung.</p>
+            <div class="footer-bottom">
+                <span>© 2026 WatAir – Entwicklungsprojekt</span>
+                <a href="#start">Zurück nach oben ↑</a>
+            </div>
         </div>
-        <div class="impact-cards">
-          <article class="impact-card reveal">
-            <img src="https://images.unsplash.com/photo-1517021897933-0e0319cfbc28?auto=format&fit=crop&w=1000&q=85" alt="Ländliche Siedlung in einer weiten Landschaft" loading="lazy">
-            <div class="impact-card-body"><span>01 / BEDARF VERSTEHEN</span><h3>Mit den Gemeinden planen.</h3><p>Keine Lösung von außen überstülpen: Zuerst müssen Wasserbedarf, lokale Bedingungen, Wünsche und bestehende Versorgungswege gemeinsam verstanden werden.</p></div>
-          </article>
-          <article class="impact-card reveal">
-            <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1000&q=85" alt="Klares Wasser in Bewegung" loading="lazy">
-            <div class="impact-card-body"><span>02 / SICHERHEIT ZUERST</span><h3>Qualität muss nachweisbar sein.</h3><p>Wasser darf erst dann als Trinkwasser genutzt werden, wenn Aufbereitung, Hygiene und unabhängige Laborprüfungen die geltenden Anforderungen bestätigen.</p></div>
-          </article>
-          <article class="impact-card reveal">
-            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85" alt="Landschaft und Natur als Lebensraum" loading="lazy">
-            <div class="impact-card-body"><span>03 / LANGFRISTIG DENKEN</span><h3>Vor Ort nutzbar bleiben.</h3><p>Ein mögliches Dorf-System müsste energieeffizient, reparierbar und mit verfügbaren Ersatzteilen wartbar sein. Schulung und lokale Verantwortung gehören dazu.</p></div>
-          </article>
-        </div>
-        <div class="impact-commitment reveal"><div><span class="impact-overline">UNSER ANSPRUCH</span><h3>Ein gemeinwohlorientiertes Ziel.<br><em>Mit ehrlichen Zwischenschritten.</em></h3></div><p>WatAir ist derzeit ein Entwicklungsprojekt und keine eingetragene gemeinnützige Organisation. Es gibt noch keine installierten Dorfanlagen oder bestätigten Versorgungsleistungen. Unser langfristiger Anspruch ist es, eine verantwortungsvolle Ergänzung zu bestehenden Wasserlösungen zu erforschen – gemeinsam mit lokalen Partnern und auf Basis belastbarer Tests.</p></div>
-      </div>
-    </section>
+    </footer>
 
-    <section class="principle section-pad" id="prinzip">
-      <div class="section-kicker reveal"><span>03</span> DAS GRUNDPRINZIP</div>
-      <div class="principle-head"><h2 class="reveal">Von Luft zu Wasser.<br><em>Schritt für Schritt.</em></h2><p class="reveal">Das Projekt orientiert sich am Prinzip der atmosphärischen Wassergewinnung. Der konkrete technische Aufbau des Tower Home wird weiterentwickelt.</p></div>
-      <div class="steps">
-        <article class="step reveal"><span>01</span><div class="step-symbol">〰</div><h3>Luft aufnehmen</h3><p>Umgebungsluft wird als Ausgangspunkt des Prozesses betrachtet.</p></article>
-        <div class="step-connector reveal">→</div>
-        <article class="step reveal"><span>02</span><div class="step-symbol">❄</div><h3>Feuchtigkeit gewinnen</h3><p>Ein technisches Konzept soll enthaltene Luftfeuchtigkeit kondensieren.</p></article>
-        <div class="step-connector reveal">→</div>
-        <article class="step reveal"><span>03</span><div class="step-symbol">◇</div><h3>Aufbereitung prüfen</h3><p>Eine mehrstufige Aufbereitung und Qualitätskontrolle muss entwickelt und validiert werden.</p></article>
-        <div class="step-connector reveal">→</div>
-        <article class="step reveal"><span>04</span><div class="step-symbol">♧</div><h3>Bereitstellen</h3><p>Das Ziel ist eine komfortable Wasserentnahme direkt am Gerät.</p></article>
-      </div>
-      <div class="principle-foot reveal"><span class="tiny-star">✳</span> Die Darstellung ist ein vereinfachtes Prinzip und keine bestätigte technische Spezifikation.</div>
-    </section>
-
-    <section class="vision-band"><div class="band-orb"></div><div class="band-content reveal"><span class="band-kicker">A NEW WAY TO THINK ABOUT WATER</span><h2>Die Zukunft entsteht<br>nicht irgendwann. <em>Sondern jetzt.</em></h2><a href="#testkunden" class="button button-light">Teil des Projekts werden <span>↗</span></a></div><div class="band-watermark">WATAIR</div></section>
-
-    <section class="early-access section-pad" id="testkunden">
-      <div class="section-kicker reveal"><span>05</span> EARLY ACCESS</div>
-      <div class="access-layout"><div class="access-copy"><span class="availability"><i></i> INTERESSE WIRD GESAMMELT</span><h2 class="reveal">Seien Sie von<br>Anfang an <em>dabei.</em></h2><p class="reveal">Wir suchen Menschen, die den WatAir Tower Home früh kennenlernen und die weitere Entwicklung begleiten möchten. Tragen Sie sich unverbindlich als Interessent für die Testkundenphase ein.</p><div class="price-card reveal"><span>GEPLANTER PREIS</span><strong>999 <small>€</small></strong><p>Voraussichtlicher Zielpreis für das Produktkonzept. Noch kein Kaufangebot.</p><div class="price-rule"></div><span class="price-foot">TESTKUNDENPHASE · IN VORBEREITUNG</span></div></div>
-      <div class="form-card reveal"><div class="form-top"><div><span class="form-kicker">WATAIR / EARLY ACCESS</span><h3>Interesse anmelden</h3></div><span class="form-step">01 — 01</span></div><p class="form-intro">Unverbindlich vormerken lassen. Wir melden uns, sobald es Neuigkeiten zur Testkundenphase gibt.</p>
-        <form id="signup-form">
-          <div class="form-row"><label>Vorname<input name="firstName" autocomplete="given-name" placeholder="Ihr Vorname" required></label><label>Nachname<input name="lastName" autocomplete="family-name" placeholder="Ihr Nachname" required></label></div>
-          <label>E-Mail-Adresse<input type="email" name="email" autocomplete="email" placeholder="name@beispiel.de" required></label>
-          <label>Telefonnummer (optional)<input type="tel" name="phone" autocomplete="tel" placeholder="+49 123 456789"></label>
-          <label>Land / Region<select name="region" required><option value="">Bitte auswählen</option><option>Deutschland</option><option>Österreich</option><option>Schweiz</option><option>Andere</option></select></label>
-          <label class="check-label"><input type="checkbox" name="consent" required><span>Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Interessenbekundung verwendet werden. <a href="#privacy">Datenschutzhinweis</a>.</span></label>
-          <button class="button button-primary submit-button" type="submit"><span>Unverbindlich vormerken</span><b>↗</b></button>
-          <p class="form-privacy">Nur notwendige Kontaktdaten. Keine Bankdaten und kein Geburtsdatum.</p><div class="form-feedback" role="status" aria-live="polite"></div>
-        </form>
-      </div></div>
-    </section>
-
-    <section class="engineering section-pad" id="technologie">
-<div class="section-kicker reveal"><span>03</span> TECHNIK & ENTWICKLUNG</div>
-<div class="engineering-head"><h2 class="reveal">Ein System.<br><em>Viele präzise Schritte.</em></h2><p class="reveal">WatAir wird als integriertes System entwickelt. Die folgenden Funktionsgruppen beschreiben den geplanten Aufbau – nicht bereits nachgewiesene Leistungsdaten.</p></div>
-<div class="engineering-grid">
-<article class="engineering-card reveal"><span>01 / AIR INTAKE</span><div class="eng-symbol">≋</div><h3>Luftführung & Vorfilter</h3><p>Ein Lüfter führt Umgebungsluft kontrolliert durch das Gerät. Ein Vorfilter soll Staub und größere Partikel zurückhalten und die nachfolgenden Komponenten schützen.</p></article>
-<article class="engineering-card reveal"><span>02 / THERMAL CORE</span><div class="eng-symbol">❄</div><h3>Kühlung & Kondensation</h3><p>Ein Kühlmodul soll geeignete Flächen unter den Taupunkt der angesaugten Luft bringen. Dabei kann Wasserdampf kondensieren und als Rohwasser gesammelt werden.</p></article>
-<article class="engineering-card reveal"><span>03 / WATER PATH</span><div class="eng-symbol">⌁</div><h3>Sammeln & Fördern</h3><p>Ein hygienisch ausgelegter Wasserweg leitet das Kondensat in einen Sammelbereich. Sensoren und eine Pumpe sollen Füllstände und Prozesszustände überwachen.</p></article>
-<article class="engineering-card reveal"><span>04 / TREATMENT</span><div class="eng-symbol">◇</div><h3>Mehrstufige Aufbereitung</h3><p>Die Wasseraufbereitung muss abhängig von Materialkontakt, Luftqualität und Messwerten entwickelt werden. Filter- und Desinfektionsstufen sind zu validieren.</p></article>
-<article class="engineering-card reveal"><span>05 / QUALITY</span><div class="eng-symbol">◎</div><h3>Qualitätskontrolle</h3><p>Geplant sind geeignete Sensorik, Wartungshinweise und externe Laborprüfungen. Erst nach bestandenen Prüfungen darf eine Trinkwassereignung behauptet werden.</p></article>
-<article class="engineering-card reveal"><span>06 / CONTROL</span><div class="eng-symbol">▤</div><h3>Steuerung & Display</h3><p>Eine elektronische Steuerung koordiniert Lüfter, Kühlung, Pumpe und Sensoren. Ein Display soll Betriebszustand, Hinweise und Wasserstand verständlich anzeigen.</p></article>
-</div>
-<div class="targets-panel reveal"><div><span class="target-kicker">PLANUNGSWERTE / ENTWICKLUNGSZIELE</span><h3>Woran wir das System messen wollen.</h3></div>
-<div class="target"><strong>2 L</strong><span>pro Person und Tag als vorläufiger Planungswert</span></div><div class="target"><strong>90 %</strong><span>angestrebte technische Verfügbarkeit</span></div><div class="target"><strong>1 Tag</strong><span>Tankpuffer als Zielgröße der Planung</span></div>
-<p class="target-note">Diese Werte sind Entwicklungs- und Auslegungsziele, keine zugesicherten Geräteleistungen. Die tatsächliche Wassergewinnung hängt unter anderem von Temperatur, relativer Luftfeuchtigkeit, Energiebedarf und Betriebsbedingungen ab. Das System muss für unterschiedliche Klimazonen untersucht werden.</p></div>
-<div class="engineering-note reveal"><b>Entwicklungsprinzip:</b> Sicherheit vor Leistungsversprechen. Materialien im Wasserkontakt, mikrobiologische Stabilität, Reinigbarkeit, Energieeffizienz und die Anforderungen des jeweiligen Einsatzlandes müssen geprüft werden. Eine Trinkwasserqualität nach den geltenden Anforderungen des Einsatzlandes ist das Ziel – sie ist noch nicht nachgewiesen.</div>
-</section>
-<section class="faq-section section-pad" id="faq"><div class="section-kicker reveal"><span>06</span> GUT ZU WISSEN</div><div class="faq-layout"><h2 class="reveal">Häufige<br><em>Fragen.</em></h2><div class="faq-list">
-      <details class="faq-item reveal"><summary>Kann ich den Tower Home bereits kaufen?<span>+</span></summary><p>Nein. Aktuell wird Interesse für eine mögliche Testkundenphase gesammelt. Es handelt sich nicht um einen Shop und es wird noch keine Bestellung oder Zahlung entgegengenommen.</p></details>
-      <details class="faq-item reveal"><summary>Was kostet der WatAir Tower Home?<span>+</span></summary><p>Als angestrebter Preis werden derzeit 999 € kommuniziert. Der finale Preis steht noch nicht fest und kann sich im Entwicklungsprozess ändern.</p></details>
-      <details class="faq-item reveal"><summary>Ist das gewonnene Wasser bereits Trinkwasser?<span>+</span></summary><p>Eine Trinkwassereignung ist noch nicht bestätigt. Dafür sind unter anderem technische Entwicklung, geeignete Aufbereitung und unabhängige Qualitätsprüfungen erforderlich.</p></details>
-      <details class="faq-item reveal"><summary>Was bedeutet Testkunde?<span>+</span></summary><p>Interessierte können sich unverbindlich vormerken lassen. Umfang, Voraussetzungen, Zeitplan und mögliche Kosten einer späteren Testphase werden erst zu einem späteren Zeitpunkt festgelegt.</p></details>
-    </div></div></section>
-  </main>
-
-  <footer class="footer" id="privacy"><div class="footer-main"><a class="footer-brand" href="#start"><img src="assets/watair-logo.svg" alt="WATAIR"></a><p>Wasser neu denken.<br>Technik mit Verantwortung.</p><a class="back-top" href="#start">ZURÜCK NACH OBEN ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> WATAIR TOWER HOME PROJECT</span><span>KONZEPTPHASE · UNVERBINDLICHE INTERESSENBEKUNDUNG</span><span>ENTWICKLUNGSPROJEKT · KEIN PRODUKTVERKAUF</span></div><div class="privacy-draft"><strong>Wichtiger Hinweis:</strong> WatAir ist derzeit ein privates Entwicklungsprojekt und keine eingetragene gemeinnützige Organisation. <strong>Datenschutz:</strong> Vor dem öffentlichen Start müssen hier die verantwortliche Stelle, vollständige Kontaktangaben, Zweck und Rechtsgrundlage, Speicherdauer, eingesetzte Dienstleister sowie Betroffenenrechte ergänzt werden. Bis dahin keine echten Interessentendaten erheben.</div></footer>
-</body></html>
+    <script src="script.js"></script>
+</body>
+</html>
