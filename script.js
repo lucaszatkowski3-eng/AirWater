@@ -1,13 +1,16 @@
 (() => {
   const progress = document.querySelector('.scroll-progress');
+  const header = document.querySelector('.site-header');
   const updateProgress = () => {
     const max = document.documentElement.scrollHeight - window.innerHeight;
     progress.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
+    header.classList.toggle('scrolled', window.scrollY > 24);
   };
   window.addEventListener('scroll', updateProgress, { passive: true });
   updateProgress();
 
   const revealItems = document.querySelectorAll('.reveal');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) revealItems.forEach(item => item.classList.add('is-visible'));
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
